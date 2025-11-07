@@ -6,7 +6,11 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "export": "next build",
+    "build-static": "next build",
+    "serve": "./serve-static.sh",
+    "serve-simple": "cd out && python3 -m http.server 8080"
   },
   "dependencies": {
     "react": "19.2.0",
